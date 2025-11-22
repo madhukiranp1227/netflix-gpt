@@ -2,6 +2,9 @@
 
 -   Create React App
 -   Tailwind Css
+-   Header
+-   Login Form
+-   SignUp Form
 
 # Features
 
@@ -22,3 +25,5 @@
 -   Netflix Gpt
     -   Search Bar
     -   Movie Suggestions
+
+1hr 1min
